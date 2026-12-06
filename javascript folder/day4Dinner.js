@@ -32,7 +32,7 @@ function mergeArray(firstArray, secondArray) {
     return newArray;
 }
 
-// Example usage
+
 let numbers1 = [3,6,44,2,9];
 let numbers2 =[7,4,2,11,3,8];
 console.log(mergeArray(numbers1,  numbers2));
